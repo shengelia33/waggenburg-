@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Waggenburg Kennels</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Alfa+Slab+One&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- გვერდის პროგრესის ზოლი -->
+  <div class="prog"></div>
+
+  <!-- ნავიგაცია -->
+  <header class="nav">
+    <a class="brand" href="#top">
+      <span class="dot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#78A75A"><path d="M4.5,12.13q-1.05,0-1.78-0.73Q2,10.68 2,9.63Q2,8.57 2.73,7.85Q3.45,7.13 4.5,7.13T6.28,7.85T7,9.63T6.28,11.4Q5.55,12.13 4.5,12.13ZM7.23,7.4Q6.5,6.68 6.5,5.63T7.23,3.85Q7.95,3.13 9,3.13t1.78,0.72T11.5,5.63T10.78,7.4Q10.05,8.13 9,8.13T7.23,7.4Zm6,0Q12.5,6.68 12.5,5.63t0.73-1.78Q13.95,3.13 15,3.13t1.78,0.72T17.5,5.63T16.78,7.4Q16.05,8.13 15,8.13T13.23,7.4Zm6.27,4.73q-1.05,0-1.77-0.73Q17,10.68 17,9.63q0-1.05 0.73-1.78q0.72-0.72 1.77-0.72t1.78,0.72T22,9.63T21.28,11.4q-0.73,0.73-1.78,0.73Zm-12.85,10q-1.13,0-1.89-0.86T4,19.23q0-1.3 0.89-2.28q0.89-0.97 1.76-1.92q0.72-0.78 1.25-1.69q0.53-0.91 1.25-1.71q0.55-0.65 1.28-1.08q0.72-0.42 1.57-0.42t1.58,0.4q0.72,0.4 1.28,1.05q0.7,0.8 1.24,1.72q0.54,0.93 1.26,1.73q0.88,0.95 1.76,1.92Q20,17.93 20,19.23q0,1.17-0.76,2.04t-1.89,0.86q-1.35,0-2.68-0.23Q13.35,21.68 12,21.68T9.33,21.9Q8,22.13 6.65,22.13Z"/></svg></span>
+      <span>Waggenburg<br>Kennels</span>
+    </a>
+
+    <ul>
+      <li><a href="#top">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#pups">Our Dogs</a></li>
+      <li><a href="#commit">Adoption Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="burger" id="bg" aria-label="Menu">
+      <i></i><i></i><i></i>
+    </button>
+  </header>
+
+  <!-- მობილურის მენიუ -->
+  <nav class="menu" id="mn">
+    <a href="#top">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#pups">Our Dogs</a>
+    <a href="#commit">Adoption Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-in">
+
+      <svg class="stick paw" viewBox="0 0 60 60">
+        <g fill="#9ccbff" stroke="#3a0220" stroke-width="3">
+          <ellipse cx="30" cy="40" rx="15" ry="12"/>
+          <ellipse cx="12" cy="26" rx="6" ry="8"/>
+          <ellipse cx="25" cy="14" rx="6" ry="8"/>
+          <ellipse cx="40" cy="14" rx="6" ry="8"/>
+          <ellipse cx="52" cy="27" rx="6" ry="8"/>
+        </g>
+      </svg>
+
+      <h1>Where Lifelong Friendship Begins</h1>
+      <p>Ethically raised, family-loved dogs finding their forever homes</p>
+      <a class="btn" href="#pups">Meet the Puppies</a>
+
+      <svg class="stick bone" viewBox="0 0 80 40">
+        <path
+          d="M16 8a9 9 0 0 0-9 9 9 9 0 0 0 7 9 9 9 0 0 0 10 6c3 0 5-2 6-4h22c1 2 3 4 6 4a9 9 0 0 0 10-6 9 9 0 0 0 7-9 9 9 0 0 0-9-9c-3 0-5 2-6 4H22c-1-2-3-4-6-4z"
+          fill="#fdfdd2" stroke="#3a0220" stroke-width="3" transform="translate(0 -1)"/>
+      </svg>
+
+    </div>
+  </section>
+
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <h2>Raised With<br>Heart &amp; Paw</h2>
+
+    <div class="scal">
+      We believe every puppy deserves the best start in life. Our dogs are part of our family,
+      socialized from day one in a loving home environment to ensure they grow into confident,
+      happy, and well-adjusted companions.
+    </div>
+  </section>
+
+
+  <!-- ===== ლეკვები ===== -->
+  <section class="pups" id="pups">
+    <div class="wrap">
+
+      <h2>Every pup has a story<br></h2>
+      <p class="sub">
+        Glimpse the playful personalities growing up in our home,<br>
+        ready for their next chapter
+      </p>
+      <a class="btn" href="#pups">Meet Them All</a>
+
+      <div class="pin">
+        <div class="stick-c">
+          <div class="cards">
+
+            <!-- ბარათი 1 -->
+            <div class="card">
+              <div class="ph">
+                <img src="Bobi.png" alt="Bobi">
+              </div>
+              <div class="txt">
+                <h3>Bobi</h3>
+                <p>Always ready for a game of fetch. Bobi has a zest for life that is absolutely contagious.</p>
+              </div>
+              <a class="btn" href="#commit">View Adoption Details</a>
+            </div>
+
+            <!-- ბარათი 2 -->
+            <div class="card">
+              <div class="ph">
+                <img src="leo.jpeg" alt="Leo">
+              </div>
+              <div class="txt">
+                <h3>Leo</h3>
+                <p>The boldest of the bunch, Leo is always the first to explore and greet new friends.</p>
+              </div>
+              <a class="btn" href="#commit">View Adoption Details</a>
+            </div>
+
+            <!-- ბარათი 3 -->
+            <div class="card">
+              <div class="ph">
+                <img src="Bufi.jpeg" alt="Bufi">
+              </div>
+              <div class="txt">
+                <h3>Bufi</h3>
+                <p>A gentle soul who loves snuggles more than anything. She is incredibly intuitive and sweet.</p>
+              </div>
+              <a class="btn" href="#commit">View Adoption Details</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== შეფასებები ===== -->
+  <section class="quotes">
+    <div class="wrap">
+
+      <h2>Tales from the<br>Waggenburg Pack</h2>
+
+      <div class="qrow">
+
+        <!-- ოჯახის ფოტო და მბრუნავი ბეჯი -->
+        <div class="fwrap">
+          <img class="fam" src="family.jpeg" alt="A happy family with their dog">
+
+          <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="48" fill="#a9b9ff"/>
+            <defs>
+              <path id="cp" d="M50 50m-33 0a33 33 0 1 1 66 0a33 33 0 1 1-66 0"/>
+            </defs>
+            <text>
+              <textPath href="#cp" textLength="204" lengthAdjust="spacing">HAPPY FAMILIES • HAPPY FAMILIES •</textPath>
+            </text>
+          </svg>
+        </div>
+
+        <!-- სლაიდერი -->
+        <div class="qtxt">
+          <div class="slide on">
+            <small>Your family name here</small>
+            <blockquote>“"Bobi became part of our family from the very first day. Our home has never been happier."”</blockquote>
+          </div>
+
+          
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ზღვარი (ნახევარწრიული კიდეები) -->
+  <div class="edge"></div>
+
+
+  <!-- ===== COMMITMENT ===== -->
+  <section class="commit" id="commit">
+    <div class="wrap">
+
+      <h2>Our Lifelong Commitment</h2>
+
+      <div class="cbox">
+        <p>
+            
+
+          We stand behind the health and temperament of every puppy. Our promise includes a health
+          guarantee, lifetime breeder support, and a commitment to responsible breeding practices
+          that prioritize the well-being of our dogs above all else.
+        </p>
+        <a class="btn" href="#contact">Learn About Our Standard</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== ფუტერი ===== -->
+  <footer id="contact">
+    <div class="wrap">
+
+      <div class="logo">
+        <span class="dot">🐾<svg class="paw" viewBox="0 0 60 60">
+          <g fill="#9ccbff" stroke="#3a0220" stroke-width="3">
+            <ellipse cx="30" cy="40" rx="15" ry="12"/>
+            <ellipse cx="12" cy="26" rx="6" ry="8"/>
+            <ellipse cx="25" cy="14" rx="6" ry="8"/>
+            <ellipse cx="40" cy="14" rx="6" ry="8"/>
+            <ellipse cx="52" cy="27" rx="6" ry="8"/>
+          </g>
+        </svg></span>
+        <span>Waggenburg<br>Kennels</span>
+      </div>
+
+      <p>45 Bark Avenue</p><br> Springfield, Ohio 45501</p>
+      <p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#46152F"><path d="M19.95,21q-3.13,0-6.18-1.36T8.23,15.78q-2.5-2.5-3.86-5.55T3,4.05Q3,3.6 3.3,3.3T4.05,3H8.1Q8.45,3 8.73,3.24T9.05,3.8L9.7,7.3Q9.75,7.7 9.68,7.97T9.4,8.45L6.98,10.9q0.5,0.93 1.19,1.79t1.51,1.66q0.78,0.78 1.63,1.44T13.1,17l2.35-2.35q0.22-0.23 0.59-0.34t0.71-0.06l3.45,0.7q0.35,0.1 0.57,0.36T21,15.9v4.05q0,0.45-0.3,0.75T19.95,21ZM6.03,9L7.68,7.35L7.25,5H5.03Q5.15,6.02 5.38,7.02T6.03,9Zm8.95,8.95q0.97,0.43 1.99,0.68T19,18.95v-2.2l-2.35-0.48l-1.68,1.68ZM6.03,9Zm8.95,8.95Z"/>  </svg>+995 573-07-48-72<br>
+        <p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#46152F"><path d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm8-7L4,8V18H20V8l-8,5Zm0-2l8-5H4l8,5ZM4,8V6V8V18V8Z"/></svg></p>dogadoption1@gmail.com</p>
+      <p><u>Privacy Policy</u><br><u>Accessibility Statement</u></p>
+
+      <div class="soc">
+        <span>f</span>
+    
+      </div>
+
+      <div class="cr">© Waggenburg Kennels</div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
